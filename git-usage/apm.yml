@@ -1,0 +1,5 @@
+name: git-usage
+version: 0.1.0
+description: Explicit consent for Git and GitHub writes, and no worktree changes without permission.
+type: hybrid
+includes: auto

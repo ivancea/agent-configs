@@ -1,9 +1,9 @@
 ---
-name: git-write-forbidden
-description: Guards Git, gh, GitHub, and other version-control writes. Use whenever a requested or implied version-control task may change the Git index, branches, remotes, configuration, pull requests, issues, assignments, or similar state. Pure read-only operations do not require this skill.
+name: git-usage
+description: Guards Git, gh, GitHub, and other version-control writes, and creating or switching worktrees. Use whenever a requested or implied version-control task may change the Git index, branches, remotes, configuration, worktrees, pull requests, issues, assignments, or similar state. Pure read-only operations do not require this skill.
 ---
 
-# Git Write Forbidden
+# Git Usage
 
 Never perform a Git, `gh`, GitHub, or other version-control write operation unless the user explicitly and unambiguously requested that operation.
 
@@ -29,6 +29,12 @@ Treat as writes anything that changes version-control or hosting state, regardle
 - Creating or changing releases, repository settings, workflows, checks, discussions, projects, or any similar GitHub state.
 
 This list is illustrative, not exhaustive. When in doubt whether an operation writes state, treat it as a write and require explicit consent.
+
+## Worktrees
+
+Never create a git worktree, or change to a different worktree, without the user's explicit permission. If you want to, ask first and state why.
+
+Elasticsearch worktrees are in `C:/elasticsearch-N`, where N is an incrementing number.
 
 ## Read-only exception
 
