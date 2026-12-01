@@ -1,6 +1,6 @@
 ---
 name: git-and-github
-description: Guards Git, gh, GitHub, and other version-control writes, creating or switching worktrees, and reading comments and pull request descriptions back after sending them. Use whenever a requested or implied version-control task may change the Git index, branches, remotes, configuration, worktrees, pull requests, issues, assignments, or similar state. Pure read-only operations do not require this skill.
+description: Guards Git, gh, GitHub, and other version-control writes, creating or switching worktrees, and how to answer review comments and threads. Use whenever a requested or implied version-control task may change the Git index, branches, remotes, configuration, worktrees, pull requests, issues, assignments, or similar state. Pure read-only operations do not require this skill.
 ---
 
 # Git and GitHub
@@ -39,6 +39,10 @@ Elasticsearch worktrees are in `C:/elasticsearch-N`, where N is an incrementing 
 ## GitHub
 
 When sending or updating comments, or pull request descriptions, always read them afterwards to check for issues such as wrong formatting.
+
+When a change does what a comment suggests, react with :+1: and don't add a comment explaining the change.
+
+When a review thread was opened by a bot, after it's answered and the commit is pushed (if the answer needed code changes), mark it resolved, unless it isn't fully done or the user says otherwise. Say that you resolved it. When a person opened the thread, don't resolve it.
 
 ## Read-only exception
 

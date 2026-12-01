@@ -1,6 +1,6 @@
 # git-and-github
 
-How agents use Git and GitHub: no writes without explicit user consent, no creating or switching worktrees without permission, and reading comments and pull request descriptions back after sending them. Read-only operations are unaffected.
+How agents use Git and GitHub: no writes without explicit user consent, no creating or switching worktrees without permission, and how to answer review comments and threads. Read-only operations are unaffected.
 
 ## Included
 

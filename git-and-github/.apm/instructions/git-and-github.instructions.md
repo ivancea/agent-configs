@@ -1,5 +1,5 @@
 ---
-description: "Git and GitHub: no version-control writes without explicit consent, no worktree changes without permission, and read comments back after sending them."
+description: "Git and GitHub: no writes without explicit consent, no worktree changes without permission, and how to answer review comments."
 applyTo: "**"
 ---
 # Git and GitHub
@@ -23,3 +23,7 @@ Elasticsearch worktrees are in `C:/elasticsearch-N`, where N is an incrementing 
 ## GitHub
 
 When sending or updating comments, or pull request descriptions, always read them afterwards to check for issues such as wrong formatting.
+
+When a change does what a comment suggests, react with :+1: and don't add a comment explaining the change.
+
+When a review thread was opened by a bot, after it's answered and the commit is pushed (if the answer needed code changes), mark it resolved, unless it isn't fully done or the user says otherwise. Say that you resolved it. When a person opened the thread, don't resolve it.
