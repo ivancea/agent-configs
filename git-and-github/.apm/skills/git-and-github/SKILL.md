@@ -1,9 +1,9 @@
 ---
-name: git-usage
-description: Guards Git, gh, GitHub, and other version-control writes, and creating or switching worktrees. Use whenever a requested or implied version-control task may change the Git index, branches, remotes, configuration, worktrees, pull requests, issues, assignments, or similar state. Pure read-only operations do not require this skill.
+name: git-and-github
+description: Guards Git, gh, GitHub, and other version-control writes, creating or switching worktrees, and reading comments and pull request descriptions back after sending them. Use whenever a requested or implied version-control task may change the Git index, branches, remotes, configuration, worktrees, pull requests, issues, assignments, or similar state. Pure read-only operations do not require this skill.
 ---
 
-# Git Usage
+# Git and GitHub
 
 Never perform a Git, `gh`, GitHub, or other version-control write operation unless the user explicitly and unambiguously requested that operation.
 
@@ -35,6 +35,10 @@ This list is illustrative, not exhaustive. When in doubt whether an operation wr
 Never create a git worktree, or change to a different worktree, without the user's explicit permission. If you want to, ask first and state why.
 
 Elasticsearch worktrees are in `C:/elasticsearch-N`, where N is an incrementing number.
+
+## GitHub
+
+When sending or updating comments, or pull request descriptions, always read them afterwards to check for issues such as wrong formatting.
 
 ## Read-only exception
 

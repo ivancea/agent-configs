@@ -1,0 +1,5 @@
+name: git-and-github
+version: 0.1.0
+description: Explicit consent for Git and GitHub writes, no worktree changes without permission, and reading comments back after sending them.
+type: hybrid
+includes: auto
